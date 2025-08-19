@@ -1,46 +1,167 @@
-# Getting Started with Create React App
+# 🚀 Portfólio Pedro Veiga
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Um portfólio profissional moderno e responsivo desenvolvido com React, TypeScript e Tailwind CSS.
 
-## Available Scripts
+## ✨ Características
 
-In the project directory, you can run:
+- 🎨 **Design Moderno**: Interface limpa e profissional com tema escuro/claro
+- 📱 **Totalmente Responsivo**: Otimizado para todos os dispositivos
+- ⚡ **Performance**: Animações suaves com Framer Motion
+- 🌙 **Tema Escuro/Claro**: Alternância automática baseada na preferência do usuário
+- 🚀 **SEO Otimizado**: Meta tags e estrutura semântica
+- 📧 **Formulário de Contato**: Funcional com validação
+- 🎯 **Navegação Suave**: Scroll automático para seções
 
-### `npm start`
+## 🛠️ Tecnologias Utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Frontend**: React 18 + TypeScript
+- **Styling**: Tailwind CSS
+- **Animações**: Framer Motion
+- **Ícones**: Lucide React
+- **Build Tool**: Create React App
+- **Deploy**: GitHub Pages
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📁 Estrutura do Projeto
 
-### `npm test`
+```
+src/
+├── components/          # Componentes React
+│   ├── Header.tsx      # Navegação principal
+│   ├── Hero.tsx        # Seção de apresentação
+│   ├── About.tsx       # Sobre mim
+│   ├── Experience.tsx  # Experiência profissional
+│   ├── Projects.tsx    # Portfólio de projetos
+│   ├── Skills.tsx      # Habilidades técnicas
+│   ├── Contact.tsx     # Formulário de contato
+│   └── Footer.tsx      # Rodapé
+├── App.tsx             # Componente principal
+├── index.tsx           # Ponto de entrada
+└── index.css           # Estilos globais
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Como Executar
 
-### `npm run build`
+### Pré-requisitos
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js 16+ 
+- npm ou yarn
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Instalação
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clone o repositório:
+```bash
+git clone https://github.com/pedroveiga/portfolio.git
+cd portfolio
+```
 
-### `npm run eject`
+2. Instale as dependências:
+```bash
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+3. Execute o projeto:
+```bash
+npm start
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+4. Abra [http://localhost:3000](http://localhost:3000) no seu navegador.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### Build para Produção
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+```bash
+npm run build
+```
 
-## Learn More
+## 🌐 Deploy no GitHub Pages
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. Adicione o script de deploy no `package.json`:
+```json
+{
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  }
+}
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+2. Instale o gh-pages:
+```bash
+npm install --save-dev gh-pages
+```
+
+3. Configure o repositório no `package.json`:
+```json
+{
+  "homepage": "https://pedroveiga.github.io/portfolio"
+}
+```
+
+4. Deploy:
+```bash
+npm run deploy
+```
+
+## 🎨 Personalização
+
+### Cores
+As cores principais podem ser alteradas no arquivo `tailwind.config.js`:
+
+```javascript
+colors: {
+  primary: {
+    50: '#f0f9ff',
+    100: '#e0f2fe',
+    // ... outras variações
+  }
+}
+```
+
+### Conteúdo
+Edite os componentes para personalizar:
+- Informações pessoais
+- Experiência profissional
+- Projetos
+- Habilidades
+- Informações de contato
+
+### Imagens
+Substitua as imagens placeholder por suas próprias:
+- Foto de perfil
+- Screenshots de projetos
+- Logos de empresas
+
+## 📱 Responsividade
+
+O portfólio é totalmente responsivo com breakpoints:
+- **Mobile**: < 768px
+- **Tablet**: 768px - 1024px
+- **Desktop**: > 1024px
+
+## 🔧 Scripts Disponíveis
+
+- `npm start` - Executa em modo desenvolvimento
+- `npm run build` - Cria build de produção
+- `npm test` - Executa testes
+- `npm run eject` - Ejecta configurações (irreversível)
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## 🤝 Contribuições
+
+Contribuições são bem-vindas! Sinta-se à vontade para:
+- Reportar bugs
+- Sugerir novas funcionalidades
+- Enviar pull requests
+
+## 📞 Contato
+
+- **Email**: pedro@example.com
+- **LinkedIn**: [pedroveiga](https://linkedin.com/in/pedroveiga)
+- **GitHub**: [pedroveiga](https://github.com/pedroveiga)
+- **Website**: [pedroveiga.dev](https://pedroveiga.dev)
+
+---
+
+⭐ Se este projeto foi útil para você, considere dar uma estrela no repositório!
