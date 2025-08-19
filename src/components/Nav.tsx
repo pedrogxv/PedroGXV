@@ -1,5 +1,4 @@
 import { Box, ChakraProvider, Text, defaultSystem } from "@chakra-ui/react";
-import logo from "../public/logo.png";
 import { Menu } from "lucide-react";
 
 export default function Nav() {
