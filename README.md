@@ -11,6 +11,6 @@ Full-stack engineer (TypeScript, Node.js/NestJS, React) focused on systems where
 `TypeScript` `Node.js` `NestJS` `React` `Next.js` `PostgreSQL` `AWS` `Terraform` `Docker` `Stripe`
 
 ### Languages
-Portuguese (native) · English (professional) · Italian · Spanish · Japanese (learning, based in Japan)
+Portuguese (native) · English (professional) · Italian · Spanish · Japanese (learning)
 
 📄 Résumé and contact: [pedroveiga.dev](https://pedroveiga.dev) · [LinkedIn](https://www.linkedin.com/in/pdrxavier)
